@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Responsive Image and Text Example</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background: #f0f0f0;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .container img {
+        width: 100%;
+        max-width: 400px;
+        object-fit: cover;
+        flex: 1;
+    }
+
+    .text-box {
+        flex: 1;
+        padding: 20px;
+        min-width: 250px;
+    }
+
+    h2 {
+        margin-top: 0;
+        color: #333;
+    }
+
+    p {
+        color: #555;
+        line-height: 1.6;
+    }
+
+    /* Responsive – Stack content on small screens */
+    @media (max-width: 700px) {
+        .container {
+            flex-direction: column;
+        }
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://i.etsystatic.com/6706558/r/il/b2dafb/5186709407/il_794xN.5186709407_ex54.jpg" alt="Sample Image">
+
+    <div class="text-box">
+        <h2>Responsive Image and Text Example</h2>
+        <p>
+            <b>Steps:</b><br>
+
+Print or draw a simple butterfly template (two wings + body) — or fold paper in half and cut a symmetrical wing shape.<br>
+
+Cut out 12 butterflies in a mix of sizes and patterns.<br>
+
+Optionally fold each butterfly slightly along the center to create 3D wings.<br>
+
+Tie lengths of fishing line (vary lengths between 10–50 cm) to the top of each butterfly (glue or tape at body).<br>
+
+Tie the other ends to the hoop/branch, spacing them so they don’t tangle.<br>
+
+Create 3–4 evenly spaced hanging points on the hoop and join them to one top ring or single hanging line.<br>
+
+Attach an eye screw to the ceiling (or use a strong adhesive hook) and hang.<br>
+        </p>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <script>
+        function press(){
+            let body=document.getElementById("main");
+            //let hd=document.createElement("h1");
+            hd.innerText="Peacock is a bird";
+            //hd.style.backgroundColor="lightpink";
+            hd.style.color="orange";
+            body.appendChild(hd);
+        }
+    </script>
+<body id="main">
+    <h1 id="hd">Peacock</h1>
+    <button id="btn" onclick="press()">click Me</button>
+</body>
+</html>

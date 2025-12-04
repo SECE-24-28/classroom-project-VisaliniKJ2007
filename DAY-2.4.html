@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navigation Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: black;
+            padding: 10px;
+        }
+        a {
+            color: white;
+            text-decoration: none;
+            padding: 10px;
+            font-size: 1.2rem;
+        }
+        section {
+            height: 80vh;
+            padding-top: 60px;
+        }
+        #hm { background-color: lightcyan;}
+        #ab { background-color: lightpink; }
+        #con { background-color: lightgreen; }
+
+        button {
+            background-color: lime;
+            color: black;
+            position: fixed;
+            top: 200px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#hm">Home</a>
+        <a href="#ab">About</a>
+        <a href="#con">Contact</a>
+    </nav>
+
+    <section id="hm">
+        <h1>Welcome to Home Section</h1>
+        <p>This is the home section of our simple webpage. Here you can explore different
+            parts of the site using the navigation bar at the top. Scroll down to learn
+            more about us and how to get in touch. We aim to provide a smooth and clean 
+            browsing experience for all our users.</p>
+    </section>
+
+    <section id="ab">
+        <h1>About Us Section</h1>
+        <p> We are a small team passionate about creating clean, simple, and user-friendly 
+            web pages. Our goal is to help beginners understand how HTML and CSS work by 
+            providing easy examples and clear structure. This site is created for learning 
+            purposes and shows how navigation and layout work in basic web design.</p>
+    </section>
+
+    <section id="con">
+        <h1>Contact Section</h1>
+        <p>If you have any questions or would like to connect with us, feel free to reach 
+            out. You can email us at <strong>example@gmail.com</strong> or call us at 
+            <strong>+91 98765 43210</strong>. We are always happy to assist you and welcome 
+            your feedback.</p>
+    </section>
+
+</body>
+</html>
